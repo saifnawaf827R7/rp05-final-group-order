@@ -12,6 +12,7 @@ from rules import can_create, order_status
 # can_create(people, total_sar)  ->  True or False
 LIMIT_CASES = [
     (3, 150, True),  # example: normal order
+    (6, 150, True),  # TC1
     # add TC1 and TC2 here, one per line
 ]
 
